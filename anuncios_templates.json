@@ -1,0 +1,335 @@
+[
+  {
+    "titulo_anuncio": "Anúncio 01 - UGC Mulher 40+ (Modelo: Loira 40+)",
+    "estrutura_base": "UGC - Loira 40+",
+    "script_completo": [
+      {
+        "bloco_funcional": "Hook/Gancho de Atenção",
+        "texto": "Cuidado com essa nova receita de chá de hibisco que está secando mulheres depois dos 40.",
+        "estrategia": "Palavra de alerta + curiosidade + segmentação etária"
+      },
+      {
+        "bloco_funcional": "Prova ou Validação (História Pessoal)",
+        "texto": "Há três semanas eu comecei a tomar esse chá antes de dormir. Vinte e um dias depois, perdi tanta medida que voltei a usar aquela calça jeans que estava juntando poeira no fundo do armário desde 2018.",
+        "estrategia": "Marco temporal específico (21 dias) + benefício emocional tangível (calça antiga)"
+      },
+      {
+        "bloco_funcional": "Quebra de Padrão / Argumentos de Diferenciação",
+        "texto": "Mulher, vou te falar a real. Essas dietas malucas de ficar sem comer e esses shakes caríssimos de farmácia já eram. O que está funcionando de verdade agora é essa receita caseira que custa menos de três reais.",
+        "estrategia": "Posicionamento contra dietas restritivas e shakes caros como 'inimigo comum'"
+      },
+      {
+        "bloco_funcional": "Autoridade / Prova Social",
+        "texto": "Eu descobri essa receita através de uma nutricionista que atende famosas em São Paulo. Ela revelou que mulheres japonesas usam esse método há gerações, e que várias influenciadoras que 'emagreceram do nada' confessaram em particular que foi por causa dessa receita.",
+        "estrategia": "Autoridade profissional + segredo cultural exótico (japonesas) + validação por celebridades"
+      },
+      {
+        "bloco_funcional": "Detalhamento do Benefício Principal",
+        "texto": "Seca aquela pochete embaixo do umbigo, define a cintura e ainda acaba com aquele inchaço no rosto que te faz parecer mais velha.",
+        "estrategia": "Benefícios específicos em áreas de dor feminina (barriga, cintura, rosto)"
+      },
+      {
+        "bloco_funcional": "Pontos de Atrito / Inimigo Comum",
+        "texto": "Enquanto isso, milhares de mulheres continuam jogando dinheiro fora com remédio de farmácia que dá efeito sanfona e enriquece laboratório bilionário que não quer que você emagreça de verdade.",
+        "estrategia": "Inimigo comum (indústria farmacêutica) + validação da frustração com efeito sanfona"
+      },
+      {
+        "bloco_funcional": "Ancoragem de Preço / Valor Percebido",
+        "texto": "Olha, eu paguei duzentos reais numa consulta pra ter acesso a essa informação. Mas uma médica decidiu gravar um vídeo explicando tudo de graça. Eu vou deixar o link aqui embaixo pra você assistir sem pagar nada.",
+        "estrategia": "Ancoragem de valor (R$200) tornando o acesso gratuito irresistível"
+      },
+      {
+        "bloco_funcional": "Escassez / Urgência",
+        "texto": "Só que esse vídeo já foi derrubado duas vezes essa semana. A indústria não quer que isso se espalhe. Então não sei até quando vai ficar no ar.",
+        "estrategia": "Urgência baseada em censura/conspiração"
+      },
+      {
+        "bloco_funcional": "Chamada para Ação (CTA)",
+        "texto": "Clica no botão aqui embaixo e assiste o vídeo agora antes que tirem do ar, tá?",
+        "estrategia": "Comando direto e claro com reforço de urgência"
+      }
+    ]
+  },
+  {
+    "titulo_anuncio": "Anúncio 02 - Autoridade Médica (Modelo: Dr Gundry)",
+    "estrutura_base": "Dr Gundry",
+    "script_completo": [
+      {
+        "bloco_funcional": "Hook/Gancho de Atenção",
+        "texto": "Meu Deus. Essa receita de chá detox de três ingredientes é o segredo que a Ivete Sangalo usou pra secar 15 quilos depois dos 50 anos.",
+        "estrategia": "Celebridade de alto impacto (Ivete) + transformação dramática em idade madura"
+      },
+      {
+        "bloco_funcional": "Promessa / Solução",
+        "texto": "Receita natural que elimina até 10 anos de gordura acumulada na barriga em apenas 3 semanas.",
+        "estrategia": "Promessa agressiva com especificidade numérica (10 anos em 3 semanas)"
+      },
+      {
+        "bloco_funcional": "Urgência (Micro-compromisso)",
+        "texto": "Se eu fosse você, eu prestava muita atenção nos próximos 40 segundos. Porque essa é a única vez que eu vou explicar isso publicamente.",
+        "estrategia": "Tempo curto definido (40s) + ameaça de perda (única vez)"
+      },
+      {
+        "bloco_funcional": "Mecanismo Único",
+        "texto": "Esse chá é o único composto natural capaz de reativar o metabolismo travado depois dos 35 anos. Ele faz o corpo voltar a queimar gordura como se você tivesse 20 anos. É o que estão chamando de 'Ozempic Natural'.",
+        "estrategia": "Explicação simplificada do mecanismo (metabolismo travado) + rótulo de moda (Ozempic Natural)"
+      },
+      {
+        "bloco_funcional": "Autoridade Transferida",
+        "texto": "Uma endocrinologista renomada que atende artistas da Globo gravou um vídeo ensinando o passo a passo completo dessa receita. O vídeo viralizou em grupos de WhatsApp e já foi assistido por mais de 500 mil mulheres.",
+        "estrategia": "Triangulação de autoridade: médica + Globo + viralização como prova social"
+      },
+      {
+        "bloco_funcional": "Prova / Jornada do Herói",
+        "texto": "Minha mãe começou a tomar na primeira semana e perdeu 2 quilos. Achou pouco. Mas em 30 dias, ela tinha perdido 11 quilos e precisou trocar o guarda-roupa inteiro.",
+        "estrategia": "Progressão de resultados tangíveis para demonstrar eficácia rápida e sustentada"
+      },
+      {
+        "bloco_funcional": "Oferta / Altruísmo",
+        "texto": "Uma consulta com essa médica custa 800 reais. Mas ela decidiu liberar o vídeo de graça porque quer ajudar o maior número possível de mulheres brasileiras antes que a indústria farmacêutica consiga censurar.",
+        "estrategia": "Justificativa nobre (ajudar mulheres) para oferecer algo valioso de graça"
+      },
+      {
+        "bloco_funcional": "Benefício Emocional / Inveja",
+        "texto": "Imagina chegar naquele churrasco de família com um corpo que vai deixar sua cunhada de queixo caído e seu marido te olhando diferente de novo.",
+        "estrategia": "Apelo à vaidade, validação social e desejo de reconhecimento no relacionamento"
+      }
+    ]
+  },
+  {
+    "titulo_anuncio": "Anúncio 03 - Polêmica Autêntica (Modelo: Adele)",
+    "estrutura_base": "Adele",
+    "script_completo": [
+      {
+        "bloco_funcional": "Hook/Gancho de Atenção (Polêmica)",
+        "texto": "Vou perder todas as minhas parcerias por falar isso, mas se essa receita caseira de 2 reais não te fizer perder pelo menos um número de roupa em 12 dias, pode me xingar nos comentários.",
+        "estrategia": "Risco de cancelamento + declaração ousada com desafio pessoal"
+      },
+      {
+        "bloco_funcional": "Identificação / Empatia (Anti-Marketing)",
+        "texto": "Eu tô cansada de ver propaganda mentirosa na internet. Tô de saco cheio. Então hoje eu resolvi mostrar aqui na minha cozinha, com meus próprios ingredientes, sem filtro nenhum, o que realmente me fez perder 14 quilos.",
+        "estrategia": "Postura de autenticidade e relutância, fugindo do padrão de vendedora"
+      },
+      {
+        "bloco_funcional": "Argumentos de Diferenciação",
+        "texto": "Eu sempre fui contra tomar remédio pra emagrecer. Nunca quis arriscar minha saúde com essas pílulas que dão taquicardia, insônia e destroem o fígado. Eu queria algo natural que funcionasse de verdade.",
+        "estrategia": "Apelo ao naturalismo contra remédios com efeitos colaterais"
+      },
+      {
+        "bloco_funcional": "Apresentação do Problema (Falha Anterior)",
+        "texto": "Muita gente me mandou mensagem dizendo que tentou fazer receita caseira pra emagrecer e não deu resultado nenhum. E eu entendo. Porque eu também passei por isso. O problema é que a maioria das receitas na internet está errada. Falta o ingrediente principal que faz tudo funcionar.",
+        "estrategia": "Valida o ceticismo de quem já tentou, introduz o conceito do 'ingrediente secreto'"
+      },
+      {
+        "bloco_funcional": "Quebra de Objeção (Facilidade)",
+        "texto": "Se você quer emagrecer sem precisar viver de saladinha, sem passar fome e sem pisar numa academia, essa receita foi feita pra você.",
+        "estrategia": "Remoção de esforço (sem dieta restritiva, sem exercícios, sem fome)"
+      },
+      {
+        "bloco_funcional": "Scarcity / Urgência (Remoção)",
+        "texto": "Corre porque esse vídeo já foi denunciado e removido 3 vezes só essa semana. Eu não sei por quanto tempo ele vai continuar no ar.",
+        "estrategia": "Urgência baseada na censura e instabilidade do link"
+      },
+      {
+        "bloco_funcional": "Visualização (Future Pacing)",
+        "texto": "Faz o seguinte: tira uma foto agora com a roupa que você tá usando. Daqui a 15 dias, veste a mesma roupa e tira outra foto. Você vai se assustar com a diferença.",
+        "estrategia": "Faz a usuária imaginar e se comprometer com o sucesso futuro"
+      }
+    ]
+  },
+  {
+    "titulo_anuncio": "Anúncio 04 - Ataque ao Concorrente (Modelo: Kelly Clarkson)",
+    "estrutura_base": "Kelly Clarkson",
+    "script_completo": [
+      {
+        "bloco_funcional": "Hook/Gancho de Atenção (Ataque)",
+        "texto": "Esquece remédio de farmácia. Essa receita caseira de 3 reais que você faz na sua cozinha em 2 minutos tá fazendo mulheres perderem até 4 quilos por semana.",
+        "estrategia": "Agressividade contra remédios + contraste de preço (R$3) + resultado semanal"
+      },
+      {
+        "bloco_funcional": "Apresentação do Problema (O Erro)",
+        "texto": "Esse é o erro que quase ninguém percebe. A internet tá cheia de versões erradas dessa receita. A maioria não funciona. E algumas podem até te fazer inchar mais. Se você já tentou e não deu certo, provavelmente você usou a versão errada.",
+        "estrategia": "Medo de fazer errado para garantir o clique na versão 'certa'"
+      },
+      {
+        "bloco_funcional": "Autoridade (Credibilidade Médica)",
+        "texto": "Quem criou essa receita foi uma nutricionista com mais de 15 anos de experiência em emagrecimento feminino. Ela atendia em clínica particular cobrando 500 reais a consulta e prescrevia essa receita como base do tratamento.",
+        "estrategia": "Estabelece origem profissional legítima da receita"
+      },
+      {
+        "bloco_funcional": "Prova Social",
+        "texto": "Foi com essa receita que eu saí de 95 quilos pra 67. E não fui só eu. Minha vizinha perdeu 13 quilos, minha prima perdeu 9 e minha sogra — de 62 anos — perdeu 8 quilos em um mês.",
+        "estrategia": "Números exatos de perda de peso de pessoas reais e relatáveis (vizinha, prima, sogra)"
+      },
+      {
+        "bloco_funcional": "Urgência (Cronômetro)",
+        "texto": "Esse vídeo com o passo a passo só vai ficar disponível por mais algumas horas. Depois disso, vai sair do ar.",
+        "estrategia": "Prazo curto para forçar ação imediata"
+      },
+      {
+        "bloco_funcional": "Validação Científica (Institucional)",
+        "texto": "O ingrediente principal dessa receita foi estudado pela USP e pela UNICAMP, e comprovaram que ele acelera a queima de gordura abdominal em até 3 vezes.",
+        "estrategia": "Nomes de instituições brasileiras de prestígio para blindar a promessa"
+      },
+      {
+        "bloco_funcional": "Chamada para Ação (CTA) com Desafio",
+        "texto": "Clica em 'Saiba Mais', faz a receita hoje em casa e volta aqui em 10 dias pra me contar o resultado. Eu tenho certeza que você vai voltar.",
+        "estrategia": "Desafio temporal que implica certeza do resultado"
+      }
+    ]
+  },
+  {
+    "titulo_anuncio": "Anúncio 05 - UGC Revelação (Modelo: Koreana UGC)",
+    "estrutura_base": "Koreana UGC",
+    "script_completo": [
+      {
+        "bloco_funcional": "Hook/Gancho de Atenção (Jurídico)",
+        "texto": "Eu posso até me complicar por mostrar isso aqui, mas se você tem canela e limão em casa, para tudo o que você tá fazendo agora.",
+        "estrategia": "Risco pessoal + comando de ação imediata com ingredientes acessíveis"
+      },
+      {
+        "bloco_funcional": "Autoridade / Segredo Revelado",
+        "texto": "Minha irmã é nutricionista e me proibiu de postar isso. Ela diz que se as colegas dela descobrirem, ela pode perder pacientes. Porque essa receita faz em casa o que elas cobram 400 reais pra prescrever no consultório.",
+        "estrategia": "Narrativa de 'whistleblower' que revela segredos da indústria"
+      },
+      {
+        "bloco_funcional": "Oferta (Valor Financeiro)",
+        "texto": "Esse método era cobrado em consultas particulares de 500 reais. Era segredo de clínica de rico. Mas uma médica decidiu liberar o vídeo completo de graça pra qualquer mulher que quiser assistir.",
+        "estrategia": "Acesso democratizado a um privilégio de elite"
+      },
+      {
+        "bloco_funcional": "Promessa Específica / Comparação",
+        "texto": "Essa receita tomada antes de dormir queima mais gordura durante a noite do que 1 hora correndo na esteira.",
+        "estrategia": "Resultado superior com zero esforço comparado ao método tradicional difícil (corrida)"
+      },
+      {
+        "bloco_funcional": "Identificação (Dor Pessoal)",
+        "texto": "Eu tinha vergonha de me olhar no espelho. Evitava foto, evitava praia, só usava roupa larga pra esconder o corpo. Meu marido dizia que me amava do jeito que eu era, mas eu não me amava.",
+        "estrategia": "Conexão emocional através da vergonha corporal e baixa autoestima"
+      },
+      {
+        "bloco_funcional": "Escassez Exata",
+        "texto": "A médica disse que só vai deixar o vídeo no ar enquanto tiver menos de 10 mil visualizações. Depois disso, ela tira. E já tá quase chegando lá.",
+        "estrategia": "Número específico de limite para gerar medo de perder a oportunidade (FOMO)"
+      },
+      {
+        "bloco_funcional": "Garantia de Eficácia",
+        "texto": "Isso não é mais uma promessa vazia de internet. É um método real, com base científica, que já ajudou milhares de mulheres. Não custa nada você assistir o vídeo e tirar suas próprias conclusões.",
+        "estrategia": "Antecipação da objeção de 'golpe' + convite de baixo compromisso"
+      }
+    ]
+  },
+  {
+    "titulo_anuncio": "Anúncio 06 - Autoridade com Famosos (Modelo: Dr Phil)",
+    "estrutura_base": "Dr Phil",
+    "script_completo": [
+      {
+        "bloco_funcional": "Hook/Gancho de Atenção (Listagem de Famosos)",
+        "texto": "Essa é a receita caseira que Ivete Sangalo, Tatá Werneck e Maisa usam por trás das câmeras pra manter a barriga chapada.",
+        "estrategia": "Agregação de múltiplas celebridades brasileiras para criar consenso de sucesso"
+      },
+      {
+        "bloco_funcional": "Apresentação da Dor (Desinformação)",
+        "texto": "A internet tá cheia de versões falsas dessa receita. Tem gente ensinando errado no TikTok, no Reels, e o pior: algumas dessas versões podem travar seu metabolismo e te fazer engordar mais.",
+        "estrategia": "Posiciona o vídeo como a única fonte verdadeira em meio ao caos da internet"
+      },
+      {
+        "bloco_funcional": "Prova Pessoal (Transferência Emocional)",
+        "texto": "Minha esposa usou essa receita e em 40 dias voltou a ter o corpo que tinha quando a gente se conheceu. Ela voltou a se sentir bonita, confiante. Nosso casamento mudou completamente.",
+        "estrategia": "Apelo ao desejo de rejuvenescimento e reconexão no relacionamento"
+      },
+      {
+        "bloco_funcional": "Mecanismo de Escassez (Proteção)",
+        "texto": "A nutricionista que criou a receita ficou preocupada com o emagrecimento rápido demais de algumas mulheres. Por isso, ela limitou o acesso ao vídeo completo.",
+        "estrategia": "Escassez baseada em 'perigo de eficácia excessiva'"
+      },
+      {
+        "bloco_funcional": "Chamada para Ação (Loop Aberto)",
+        "texto": "Clica em 'Saiba Mais' e assiste o vídeo agora. Eu já tô curioso pra saber qual vai ser a primeira roupa nova tamanho M que você vai comprar depois.",
+        "estrategia": "Expectativa de interação futura baseada no sucesso inevitável"
+      }
+    ]
+  },
+  {
+    "titulo_anuncio": "Anúncio 07 - UGC Transformação (Modelo: Loira UGC 2)",
+    "estrutura_base": "Loira UGC (2)",
+    "script_completo": [
+      {
+        "bloco_funcional": "Hook/Gancho de Atenção",
+        "texto": "Eu posso até ser bloqueada por falar isso, mas essa é a receita caseira que tá substituindo remédio de farmácia pra emagrecer no Brasil inteiro.",
+        "estrategia": "Risco pessoal + magnitude da afirmação (Brasil inteiro)"
+      },
+      {
+        "bloco_funcional": "Identificação do Erro (O Segredo)",
+        "texto": "Se você já tentou receita caseira pra emagrecer e não funcionou, a culpa não é sua. Eu passei 6 meses tentando de tudo, gastei dinheiro com chá, com cápsula, com dieta, e nada. O problema é que eu não sabia a proporção certa dos ingredientes.",
+        "estrategia": "Valida o fracasso anterior, tira a culpa da usuária e coloca no 'método errado'"
+      },
+      {
+        "bloco_funcional": "Prova e Benefício Emocional",
+        "texto": "Fui de 89 quilos pra 63. Perdi 26 quilos. E olha, a primeira coisa que eu fiz foi ir no shopping comprar um vestido justo. Fazia anos que eu não usava vestido. Eu chorei no provador, gente. De felicidade.",
+        "estrategia": "Transformação física ligada a conquista emocional profunda (autoestima/liberdade)"
+      },
+      {
+        "bloco_funcional": "Explicação do Mecanismo (Científico Simplificado)",
+        "texto": "Essa receita funciona como um acelerador metabólico natural. Ela faz o seu corpo voltar a queimar gordura sozinho, mesmo parada, mesmo dormindo. É como se religasse uma chave que estava desligada no seu organismo.",
+        "estrategia": "Metáfora visual simples (chave desligada) + termos acessíveis para explicar o mecanismo"
+      },
+      {
+        "bloco_funcional": "Prova de Potência (Exagero)",
+        "texto": "Tem mulher no grupo dizendo que precisou começar a comer mais porque tava emagrecendo rápido demais. Imagina ter esse problema?",
+        "estrategia": "Hipérbole para demonstrar potência extrema da solução"
+      },
+      {
+        "bloco_funcional": "CTA e Promessa Imediata",
+        "texto": "Clica no link, assiste o vídeo e se prepara. Porque daqui a uma semana, quando você subir na balança, você vai me agradecer.",
+        "estrategia": "Promessa de gratificação rápida (1 semana) + vínculo emocional (agradecimento)"
+      }
+    ]
+  },
+  {
+    "titulo_anuncio": "Anúncio 08 - Híbrido Emocional (Modelo: Mix Koreana + Loira 40+)",
+    "estrutura_base": "Híbrido (Koreana UGC + UGC Loira 40+)",
+    "script_completo": [
+      {
+        "bloco_funcional": "Hook/Gancho de Atenção (Choque + Curiosidade)",
+        "texto": "Para tudo. Se você é mulher e tem mais de 35 anos, essa receita de dois ingredientes que custa menos de 2 reais vai mudar sua vida.",
+        "estrategia": "Comando de interrupção + segmentação direta (mulher 35+) + preço baixíssimo"
+      },
+      {
+        "bloco_funcional": "Autoridade / Segredo Revelado",
+        "texto": "Uma médica endocrinologista que atendia em clínica de luxo em São Paulo decidiu revelar a receita que ela cobrava 600 reais pra passar pros pacientes. Ela disse que não aguenta mais ver mulher sofrendo com dieta que não funciona.",
+        "estrategia": "Narrativa de profissional que rompe com a elite para democratizar o acesso"
+      },
+      {
+        "bloco_funcional": "Identificação (Dor Pessoal)",
+        "texto": "Eu sei o que é acordar de manhã e não ter vontade de se olhar no espelho. Sei o que é experimentar roupa na loja e querer chorar. Sei o que é evitar sair com as amigas porque nenhuma roupa fica boa.",
+        "estrategia": "Conexão emocional profunda através de múltiplas dores cotidianas femininas"
+      },
+      {
+        "bloco_funcional": "Prova ou Validação (História Pessoal)",
+        "texto": "Eu tomei essa receita por 25 dias. No décimo dia, minha aliança ficou folgada. No vigésimo dia, precisei apertar o cinto da calça dois furos. No vigésimo quinto dia, minha filha me olhou e disse: 'Mãe, você tá diferente. Tá bonita.'",
+        "estrategia": "Progressão detalhada com marcos emocionais (aliança, cinto, elogio da filha)"
+      },
+      {
+        "bloco_funcional": "Quebra de Padrão / Diferenciação",
+        "texto": "Enquanto as farmácias faturam milhões vendendo remédio que dá efeito colateral e efeito sanfona, essa receita natural tá mudando a vida de milhares de mulheres com ingredientes que você já tem na sua cozinha.",
+        "estrategia": "Inimigo comum (farmácias) + contraste com solução acessível e natural"
+      },
+      {
+        "bloco_funcional": "Ancoragem de Preço / Valor Percebido",
+        "texto": "O vídeo completo com o passo a passo era vendido por 197 reais num curso online. Mas a médica decidiu liberar o acesso gratuito por tempo limitado.",
+        "estrategia": "Ancoragem de valor (R$197) tornando o acesso gratuito irresistível"
+      },
+      {
+        "bloco_funcional": "Escassez / Urgência",
+        "texto": "Ela já avisou que vai tirar do ar quando chegar a 5 mil visualizações. E tá perto. Muito perto.",
+        "estrategia": "Limite específico de visualizações para gerar urgência real"
+      },
+      {
+        "bloco_funcional": "Chamada para Ação (CTA)",
+        "texto": "Clica no botão aqui embaixo agora, assiste o vídeo de graça e começa ainda hoje. Daqui a 20 dias você vai entender por que eu tô tão insistente.",
+        "estrategia": "Comando direto + projeção de resultado futuro + tom pessoal"
+      }
+    ]
+  }
+]
